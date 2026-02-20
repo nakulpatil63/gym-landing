@@ -1,0 +1,65 @@
+========================================
+  ELITEFIT GYM - START YOUR PROJECT
+========================================
+
+WINDOWS USERS - FOLLOW THESE STEPS:
+
+Step 1: Open Command Prompt (CMD)
+----------------------------------
+- Press Windows Key + R
+- Type: cmd
+- Press Enter
+
+
+Step 2: Navigate to Your Project
+----------------------------------
+Copy and paste this command:
+
+cd "C:\Users\NAKUL PATIL\Downloads\langin gympg"
+
+
+Step 3: Install Dependencies
+----------------------------------
+Copy and paste this command:
+
+npm install
+
+(This will take 1-2 minutes)
+
+
+Step 4: Start the Development Server
+----------------------------------
+Copy and paste this command:
+
+npm run dev
+
+
+Step 5: Open Your Browser
+----------------------------------
+Go to: http://localhost:5173
+
+
+========================================
+  THAT'S IT! YOUR LANDING PAGE IS LIVE!
+========================================
+
+You should see:
+✓ Full-screen hero section
+✓ Smooth animations
+✓ All 8 sections
+✓ Premium gym design
+
+
+TO STOP THE SERVER:
+Press Ctrl + C in the command prompt
+
+
+ALTERNATIVE - DOUBLE CLICK THIS FILE:
+RUN_PROJECT.bat
+
+
+NEED HELP?
+Read: WINDOWS_SETUP.md
+
+
+========================================
